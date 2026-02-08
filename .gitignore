@@ -1,0 +1,25 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment & Config
+.env
+application/config/database.php
+application/config/config.php
+**/database.php
+**/config/database.php
+# Uploads (Keep system uploads like logos, but ignore user content if possible, though user might want everything for now)
+# keeping uploads for now as it seems to contain system branding.
+
+# IDEs
+.vscode/
+.idea/
+
+# SQL dumps and install files
+*.sql
+uploads/install.sql
+update_branding.sql
